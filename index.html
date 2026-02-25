@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mini Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Mini Quiz Game</h1>
+        <div id="quiz">
+            <p id="question">Question text here</p>
+            <div class="options">
+                <button class="option-btn" onclick="checkAnswer(0)">Option 1</button>
+                <button class="option-btn" onclick="checkAnswer(1)">Option 2</button>
+                <button class="option-btn" onclick="checkAnswer(2)">Option 3</button>
+                <button class="option-btn" onclick="checkAnswer(3)">Option 4</button>
+            </div>
+        </div>
+        <p id="score"></p>
+        <button id="restart" onclick="restartQuiz()">Restart Quiz</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
